@@ -1,0 +1,6 @@
+{
+  "name": "O.C.F. Sanskritik Manch",
+  "description": "Official heritage website of O.C.F. Sanskritik Manch, Sector 29, Chandigarh (Established 1967) — home to Northern India's pioneering permanent revolving stage, cultural programmes, Chandigarh press archives, ticket bookings, and venue & technical equipment rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
